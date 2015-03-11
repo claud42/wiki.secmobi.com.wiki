@@ -29,3 +29,14 @@ Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! Here we collect all kin
 * [[News Sites]]
 * [[Academic Conferences]]
 * [[Industrial Conferences]]
+
+### People
+* [[Communities]]
+* [[Researchers]]
+* [[Companies]]
+
+### Projects
+
+### Vulnerabilities
+
+### Malware
