@@ -2,7 +2,7 @@ Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! We collect all kinds of
 
 -Claud
 
-You can also find some [[Other Mobile Security Wikis]].
+You can also find some [[other mobile security resource collections]]. 
 
 ### Security Tools
 * [[Android Static Analysis Tool]]
