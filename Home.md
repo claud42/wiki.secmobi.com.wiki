@@ -1,4 +1,4 @@
-Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! Here we collect all kinds of resources for mobile security research. You're welcome to edit any existing pages :)
+Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! We collect all kinds of resources for mobile security research. You're welcome to edit all existing pages :)
 
 -Claud
 
@@ -49,6 +49,6 @@ You can also find some [[Other Mobile Security Wikis]].
 [[Acknowledgements]]
 
 #### Contacts
-Email: Claud <secmobi@gmail.com>
+Email: <secmobi@gmail.com>
 
 [Submit an issue here](https://github.com/secmobi/wiki.secmobi.com/issues)
