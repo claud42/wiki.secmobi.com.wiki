@@ -1,5 +1,3 @@
-# Books
-
 ### Android Malware and Analysis
 Author: Ken Dunham, Shane Hartman, Manu Quintans, Jose Andre Morales, Tim Strazzere
 
