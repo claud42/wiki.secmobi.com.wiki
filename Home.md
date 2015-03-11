@@ -1,6 +1,5 @@
 Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! Here we collect all kinds of resources for mobile security research. You're welcome to edit any existing pages :)
 
-## Pages Navigation
 ### Security Tools
 * [[Android Static Analysis Tool]]
 * [[Android Dynamic Analysis Tools]]
@@ -16,3 +15,11 @@ Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! Here we collect all kin
 * [[iOS Applications and Native Utilities]]
 * [[iOS Vulnerability Mining Tools]]
 * [[iOS Forensics Tools]]
+
+### Publications
+* [[Books]]
+* [[Academic Papers]]
+* [[Conference Presentations]]
+* [[Technical Reports]]
+* [[Whitepapers]]
+* [[Tutorials]]
