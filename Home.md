@@ -1,4 +1,8 @@
-Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! We collect all kinds of resources for mobile security research. You're welcome to edit all existing pages :)
+Welcome! 
+
+The SecMobi Wiki has been migrated to Github now. You can still use <http://wiki.secmobi.com> to visit it. 
+
+We collect all kinds of resources for mobile security research. You're welcome to edit all existing pages :)
 
 -Claud
 
