@@ -1,6 +1,8 @@
 Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! Here we collect all kinds of resources for mobile security research. You're welcome to edit any existing pages :)
 
-[[Other Mobile Security Wikis]]
+-Claud
+
+You can also find some [[Other Mobile Security Wikis]].
 
 ### Security Tools
 * [[Android Static Analysis Tool]]
@@ -47,5 +49,6 @@ Welcome to the SecMobi Wiki (previous wiki.secmobi.com)! Here we collect all kin
 [[Acknowledgements]]
 
 #### Contacts
-Email: secmobi@gmail.com
+Email: Claud <secmobi@gmail.com>
+
 [Submit an issue here](https://github.com/secmobi/wiki.secmobi.com/issues)
